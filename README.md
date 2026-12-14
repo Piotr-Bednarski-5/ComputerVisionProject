@@ -139,6 +139,8 @@ Without `--save-figs`, `evaluate.py` opens 24 plot windows one after another. Ke
 - I used only one train/validation split, so differences of about 1 point between models are within noise.
 - The Haar cascade finds only roughly frontal faces.
 - Webcam images differ from FER2013, so live predictions are less reliable than the test scores. Even, frontal lighting helps.
+## Plans
+I'm Planning on trying other architectures to achieve better scores.
 
 ## License and credits
 
