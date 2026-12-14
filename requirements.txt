@@ -1,0 +1,18 @@
+# Tested with Python 3.11
+# Keras runs on the PyTorch backend (KERAS_BACKEND=torch is set inside the scripts).
+# TensorFlow is still needed: keras.utils.image_dataset_from_directory and the
+# augmentation pipeline in train.py use tf.data. app.py alone runs without it.
+#
+# For GPU training install the CUDA build of torch first, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+
+keras>=3.10
+torch>=2.5
+tensorflow>=2.18
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.9
+scikit-learn>=1.5
+opencv-python>=4.10
+pillow>=10.0
+kagglehub>=1.0   # dataset_download(output_dir=...) used in eda.py
